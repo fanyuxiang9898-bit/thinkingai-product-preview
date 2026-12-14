@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[5712,["534","static/chunks/534-daa0997429de1472.js","446","static/chunks/446-8ec451909485a64b.js","253","static/chunks/253-6a7341b4bb43d9b2.js","177","static/chunks/app/layout-b6aa518403aaafbc.js"],"Header"]
+3:I[9571,[],""]
+4:I[5263,[],""]
+:HL["/thinkingai-product-preview/_next/static/css/3bd4a61ce26225d3.css","style"]
+:HL["/thinkingai-product-preview/_next/static/css/91640146fe2db7cf.css","style"]
+:HL["/thinkingai-product-preview/_next/static/css/6d73db033fe7907d.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/thinkingai-product-preview/_next/static/css/3bd4a61ce26225d3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/thinkingai-product-preview/_next/static/css/91640146fe2db7cf.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/thinkingai-product-preview/_next/static/css/6d73db033fe7907d.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","className":"__variable_1c6988 __variable_abb83e __variable_176158","children":["$","body",null,{"className":"font-sans antialiased bg-white text-zinc-900 min-h-screen flex flex-col","children":[["$","$L2",null,{}],["$","main",null,{"id":"site-content-root","className":"flex-grow","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"bgoxNw0FL46_zQ2bb67XZ"}

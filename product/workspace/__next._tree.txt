@@ -1,5 +1,5 @@
 :HL["/thinkingai-product-preview/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/thinkingai-product-preview/_next/static/css/3bd4a61ce26225d3.css","style"]
+:HL["/thinkingai-product-preview/_next/static/css/ac935b1a37fa93d4.css","style"]
 :HL["/thinkingai-product-preview/_next/static/css/91640146fe2db7cf.css","style"]
 :HL["/thinkingai-product-preview/_next/static/css/6d73db033fe7907d.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"product","param":null,"prefetchHints":0,"slots":{"children":{"name":"workspace","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"bgoxNw0FL46_zQ2bb67XZ"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"product","param":null,"prefetchHints":0,"slots":{"children":{"name":"workspace","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"7ci6-UEG61Ryu-Ao3HGhM"}
